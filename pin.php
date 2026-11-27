@@ -1,3 +1,7 @@
+<?php
+// Detectar si el instructor rebotó al usuario por PIN incorrecto para mostrar la alerta visual
+$error_pin = isset($_GET['error']) && $_GET['error'] == 'pin_malo';
+?>
 <!DOCTYPE html><html class="h-full bg-[#111113]" lang="es"><head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
